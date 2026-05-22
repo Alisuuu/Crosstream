@@ -4,7 +4,7 @@
       "delegate_permission/common.handle_all_urls"
     ],
     "target": {
-      "namespace": "Project CrossS",
+      "namespace": "android_app",
       "package_name": "com.alisu.crosshair.app",
       "sha256_cert_fingerprints": [
         "A7:41:24:18:FD:7B:BE:C2:DA:2D:E4:BD:37:DF:32:A6:1D:31:3F:BE:EF:E5:4B:F3:69:7C:9B:C8:CD:70:7A:AA"

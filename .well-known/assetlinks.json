@@ -1,11 +1,15 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.alisu.crosshair.app",
-      "sha256_cert_fingerprints":
-        ["BF:97:14:17:93:6E:36:FD:8D:40:99:62:83:D2:39:82:D2:EB:17:E8:CB:A5:25:E2:4B:B3:A6:5A:DB:C2:1A:29"]
+      "sha256_cert_fingerprints": [
+        "BF:97:14:17:93:6E:36:FD:8D:40:99:62:83:D2:39:82:D2:EB:17:E8:CB:A5:25:E2:4B:B3:A6:5A:DB:C2:1A:29",
+        "A7:41:24:18:FD:7B:BE:C2:DA:2D:E4:BD:37:DF:32:A6:1D:31:3F:BE:EF:E5:4B:F3:69:7C:9B:C8:CD:70:7A:AA"
+      ]
     }
   }
 ]

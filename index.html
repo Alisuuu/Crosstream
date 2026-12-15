@@ -9,7 +9,12 @@
         (function () {
             try {
                 if (location.pathname.split('/').pop() === 'index.html' && (location.search || location.hash)) return;
-                var stored = localStorage.getItem('cl-lang');
+                var stored = null;
+                try { stored = localStorage.getItem('cl-lang'); } catch (err) {}
+                if (!stored) {
+                    var m = document.cookie.match(/(?:^|;\s*)cl-lang=([^;]*)/);
+                    if (m) stored = decodeURIComponent(m[1]);
+                }
                 var browser = (navigator.languages && navigator.languages[0]) || navigator.language || 'pt-PT';
                 var lang = stored || browser;
                 lang = String(lang).toLowerCase().indexOf('en') === 0 ? 'en' : 'pt';
@@ -86,7 +91,7 @@
         Termos
     </a>
 
-    <a href="en/index.html" onclick="try{localStorage.setItem('cl-lang','en')}catch(e){}" class="absolute top-4 right-4 text-gray-400 hover:text-white text-xs tracking-[0.15em] uppercase transition-colors duration-200 z-50">
+    <a href="en/index.html" data-lang="en" class="absolute top-4 right-4 text-gray-400 hover:text-white text-xs tracking-[0.15em] uppercase transition-colors duration-200 z-50">
         EN
     </a>
 
@@ -156,5 +161,19 @@
             <path d="M4 12h15m-6-6 6 6-6 6"/>
         </svg>
     </a>
+    <script>
+        (function () {
+            var links = document.querySelectorAll('a[data-lang]');
+            for (var i = 0; i < links.length; i++) {
+                (function (a) {
+                    a.addEventListener('click', function () {
+                        var lang = a.getAttribute('data-lang');
+                        try { localStorage.setItem('cl-lang', lang); } catch (e) {}
+                        try { document.cookie = 'cl-lang=' + lang + ';max-age=31536000;path=/;samesite=Lax'; } catch (e) {}
+                    });
+                })(links[i]);
+            }
+        })();
+    </script>
 </body>
 </html>

@@ -4,6 +4,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Política de Privacidade - Alive</title>
+    <script>
+        (function () {
+            try {
+                var stored = localStorage.getItem('cl-lang');
+                var browser = (navigator.languages && navigator.languages[0]) || navigator.language || 'pt-PT';
+                var lang = stored || browser;
+                lang = String(lang).toLowerCase().indexOf('en') === 0 ? 'en' : 'pt';
+                var page = (document.documentElement.getAttribute('lang') || 'pt').toLowerCase().indexOf('en') === 0 ? 'en' : 'pt';
+                if (lang !== page) {
+                    var file = location.pathname.split('/').pop() || 'index.html';
+                    location.replace(page === 'en' ? '../' + file : 'en/' + file);
+                }
+            } catch (e) {}
+        })();
+    </script>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
     <style>
@@ -17,6 +32,10 @@
     </style>
 </head>
 <body class="bg-black text-gray-300 overflow-x-hidden">
+    <a href="en/privacy.html" onclick="try{localStorage.setItem('cl-lang','en')}catch(e){}" class="absolute top-4 right-4 text-gray-400 hover:text-white text-xs tracking-[0.15em] uppercase transition-colors duration-200 z-50">
+        EN
+    </a>
+
     <div class="absolute w-[400px] h-[400px] rounded-full bg-red-950/10 blur-[130px] top-[10%] left-[5%] pointer-events-none"></div>
     <div class="absolute w-[400px] h-[400px] rounded-full bg-blue-950/10 blur-[130px] bottom-[20%] right-[5%] pointer-events-none"></div>
 

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Alive</title>
+    <script>
+        (function () {
+            try {
+                var stored = localStorage.getItem('cl-lang');
+                var browser = (navigator.languages && navigator.languages[0]) || navigator.language || 'pt-PT';
+                var lang = stored || browser;
+                lang = String(lang).toLowerCase().indexOf('en') === 0 ? 'en' : 'pt';
+                var page = (document.documentElement.getAttribute('lang') || 'pt').toLowerCase().indexOf('en') === 0 ? 'en' : 'pt';
+                if (lang !== page) {
+                    var file = location.pathname.split('/').pop() || 'index.html';
+                    location.replace(page === 'en' ? '../' + file : 'en/' + file);
+                }
+            } catch (e) {}
+        })();
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #000000;
+            font-family: 'Orbitron', sans-serif;
+        }
+        .privacy-content {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-black text-gray-300 overflow-x-hidden">
+    <a href="../index.html" onclick="try{localStorage.setItem('cl-lang','pt')}catch(e){}" class="absolute top-4 right-4 text-gray-400 hover:text-white text-xs tracking-[0.15em] uppercase transition-colors duration-200 z-50">
+        PT
+    </a>
+
+    <div class="absolute w-[400px] h-[400px] rounded-full bg-red-950/10 blur-[130px] top-[10%] left-[5%] pointer-events-none"></div>
+    <div class="absolute w-[400px] h-[400px] rounded-full bg-blue-950/10 blur-[130px] bottom-[20%] right-[5%] pointer-events-none"></div>
+
+    <div class="relative z-10 min-h-screen">
+        <div class="max-w-4xl mx-auto px-4 py-12">
+            <a href="index.html" class="inline-block mb-8 text-gray-400 hover:text-white text-xs tracking-[0.15em] uppercase transition-colors duration-200">
+                ← Back
+            </a>
+
+            <h1 class="text-4xl md:text-5xl font-bold tracking-[0.25em] uppercase text-white drop-shadow-[0_0_15px_rgba(255,255,255,0.25)] mb-2">
+                Privacy Policy
+            </h1>
+            <p class="text-red-500 tracking-[0.1em] uppercase text-sm mb-12">Alive - Live Streaming Platform</p>
+
+            <div class="privacy-content space-y-8 text-base leading-relaxed">
+
+                <section>
+                    <h2 class="text-2xl font-bold text-white mb-4 uppercase tracking-[0.15em]">1. Introduction</h2>
+                    <p>
+                        The Alive Privacy Policy ("Application") was created to inform users about how we collect, use and protect their personal data. We are committed to transparency and compliance with the Brazilian General Data Protection Law (LGPD).
+                    </p>
+                </section>
+
+                <section>
+                    <h2 class="text-2xl font-bold text-white mb-4 uppercase tracking-[0.15em]">2. Data Collected</h2>
+                    <p class="mb-3">We collect the following personal data:</p>
+                    <ul class="list-disc list-inside space-y-2 ml-2">
+                        <li><strong>Authentication Data:</strong> Email, username and password (stored securely)</li>
+                        <li><strong>Profile:</strong> Profile information such as photo, bio and description</li>
+                        <li><strong>Streaming Data:</strong> Live title, description, duration and streaming history</li>
+                        <li><strong>Technical Data:</strong> IP address, device type, operating system and browser</li>
+                        <li><strong>Interaction Data:</strong> Comments, reactions, followers and block lists</li>
+                        <li><strong>Payment Data:</strong> Financial information for monetization (processed by third parties)</li>
+                        <li><strong>Access Logs:</strong> IP addresses, access times and activity on the platform</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2 class="text-2xl font-bold text-white mb-4 uppercase tracking-[0.15em]">3. Legal Basis for Data Collection</h2>
+                    <p class="mb-3">We collect your data based on:</p>
+                    <ul class="list-disc list-inside space-y-2 ml-2">
+                        <li><strong>Consent:</strong> When you create your account and use the platform</li>
+                        <li><strong>Contract:</strong> To provide live streaming services</li>
+                        <li><strong>Legal Obligation:</strong> Compliance with laws and regulations</li>
+                        <li><strong>Legitimate Interest:</strong> Security, fraud prevention and service improvement</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2 class="text-2xl font-bold text-white mb-4 uppercase tracking-[0.15em]">4. Use of Data</h2>
+                    <p class="mb-3">We use your data to:</p>
+                    <ul class="list-disc list-inside space-y-2 ml-2">
+                        <li>Create and maintain your account</li>
+                        <li>Process your live streams</li>
+                        <li>Facilitate payments and monetization</li>
+                        <li>Personalize your experience</li>
+                        <li>Send notifications and updates (with your consent)</li>
+                        <li>Prevent fraud and ensure security</li>
+                        <li>Comply with legal obligations</li>
+                        <li>Improve our services and future developments</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2 class="text-2xl font-bold text-white mb-4 uppercase tracking-[0.15em]">5. Data Sharing</h2>
+                    <p class="mb-3">Your data may be shared with:</p>
+                    <ul class="list-disc list-inside space-y-2 ml-2">
+                        <li><strong>Service Providers:</strong> Companies that process payments, hosting and data analysis</li>
+                        <li><strong>Advertising Partners:</strong> To display personalized content (with consent)</li>
+                        <li><strong>Legal Authorities:</strong> When required by law or in case of terms violations</li>
+                        <li><strong>Other Users:</strong> Public profile information (name, photo, bio) is visible to all users</li>
+                    </ul>
+                    <p class="mt-3">We do not sell your personal data to third parties.</p>
+                </section>
+
+                <section>
+                    <h2 class="text-2xl font-bold text-white mb-4 uppercase tracking-[0.15em]">6. Data Security</h2>
+                    <p>
+                        We implement technical and organizational security measures to protect your data, including:
+                    </p>
+                    <ul class="list-disc list-inside space-y-2 ml-2 mt-3">
+                        <li>Encryption of data in transit (HTTPS/TLS)</li>
+                        <li>Password encryption</li>
+                        <li>Access controls and authentication</li>
+                        <li>24/7 security monitoring</li>
+                        <li>Regular security updates</li>
+                    </ul>
+                    <p class="mt-3">
+                        <strong>Note:</strong> No system is 100% secure. Although we implement best practices, we cannot guarantee absolute security.
+                    </p>
+                </section>
+
+                <section>
+                    <h2 class="text-2xl font-bold text-white mb-4 uppercase tracking-[0.15em]">7. User Rights (LGPD)</h2>
+                    <p class="mb-3">You have the right to:</p>
+                    <ul class="list-disc list-inside space-y-2 ml-2">
+                        <li><strong>Access:</strong> Request a copy of your personal data</li>
+                        <li><strong>Rectify:</strong> Correct inaccurate or incomplete data</li>
+                        <li><strong>Delete:</strong> Request the deletion of your data (right to be forgotten)</li>
+                        <li><strong>Portability:</strong> Receive your data in a structured format</li>
+                        <li><strong>Revoke Consent:</strong> Withdraw consent for data collection and processing</li>
+                        <li><strong>Object:</strong> Refuse data processing for specific purposes</li>
+                    </ul>
+                    <p class="mt-3">To exercise the right to deletion, see the <a href="delete.html" class="text-red-400 hover:text-red-300 underline underline-offset-2">Data Deletion Policy</a>. For the other rights, contact: <strong>alisucodm@gmail.com</strong></p>
+                </section>
+
+                <section>
+                    <h2 class="text-2xl font-bold text-white mb-4 uppercase tracking-[0.15em]">8. Data Retention</h2>
+                    <p>
+                        We retain your personal data while your account is active. After account deletion, we keep data as necessary to:
+                    </p>
+                    <ul class="list-disc list-inside space-y-2 ml-2 mt-3">
+                        <li>Comply with legal obligations (up to 5 years)</li>
+                        <li>Resolve legal disputes</li>
+                        <li>Audit and security records</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2 class="text-2xl font-bold text-white mb-4 uppercase tracking-[0.15em]">9. Cookies and Tracking</h2>
+                    <p class="mb-3">
+                        Alive uses cookies to:
+                    </p>
+                    <ul class="list-disc list-inside space-y-2 ml-2">
+                        <li>Keep you signed in</li>
+                        <li>Remember preferences</li>
+                        <li>Analyze platform usage</li>
+                        <li>Display personalized content</li>
+                    </ul>
+                    <p class="mt-3">You can disable cookies in your browser settings, but this may affect functionality.</p>
+                </section>
+
+                <section>
+                    <h2 class="text-2xl font-bold text-white mb-4 uppercase tracking-[0.15em]">10. Changes to This Policy</h2>
+                    <p>
+                        We may update this Privacy Policy periodically. We will notify you of significant changes via email or a notice within the application. Continued use after the changes constitutes acceptance of the new policy.
+                    </p>
+                </section>
+
+                <section>
+                    <h2 class="text-2xl font-bold text-white mb-4 uppercase tracking-[0.15em]">11. Contact</h2>
+                    <p class="mb-3">
+                        For questions about this Privacy Policy or to exercise your rights, contact:
+                    </p>
+                    <div class="bg-gray-900/50 border border-gray-800 p-4 rounded mt-3">
+                        <p><strong>Email:</strong> alisucodm@gmail.com</p>
+                        <p><strong>Support:</strong> alisucodm@gmail.com</p>
+                        <p><strong>Last updated:</strong> October 7, 2026</p>
+                    </div>
+                </section>
+
+                <div class="border-t border-gray-800 mt-12 pt-8 text-center text-sm text-gray-500">
+                    <p>© 2026 Alive. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

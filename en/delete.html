@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Deletion Policy - Crosslive</title>
+    <script>
+        (function () {
+            try {
+                var stored = localStorage.getItem('cl-lang');
+                var browser = (navigator.languages && navigator.languages[0]) || navigator.language || 'pt-PT';
+                var lang = stored || browser;
+                lang = String(lang).toLowerCase().indexOf('en') === 0 ? 'en' : 'pt';
+                var page = (document.documentElement.getAttribute('lang') || 'pt').toLowerCase().indexOf('en') === 0 ? 'en' : 'pt';
+                if (lang !== page) {
+                    var file = location.pathname.split('/').pop() || 'index.html';
+                    location.replace(page === 'en' ? '../' + file : 'en/' + file);
+                }
+            } catch (e) {}
+        })();
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #000000;
+            font-family: 'Orbitron', sans-serif;
+        }
+        .privacy-content {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-black text-gray-300 overflow-x-hidden">
+    <a href="../index.html" onclick="try{localStorage.setItem('cl-lang','pt')}catch(e){}" class="absolute top-4 right-4 text-gray-400 hover:text-white text-xs tracking-[0.15em] uppercase transition-colors duration-200 z-50">
+        PT
+    </a>
+
+    <div class="absolute w-[400px] h-[400px] rounded-full bg-red-950/10 blur-[130px] top-[10%] left-[5%] pointer-events-none"></div>
+    <div class="absolute w-[400px] h-[400px] rounded-full bg-blue-950/10 blur-[130px] bottom-[20%] right-[5%] pointer-events-none"></div>
+
+    <div class="relative z-10 min-h-screen">
+        <div class="max-w-4xl mx-auto px-4 py-12">
+            <a href="index.html" class="inline-block mb-8 text-gray-400 hover:text-white text-xs tracking-[0.15em] uppercase transition-colors duration-200">
+                ← Back
+            </a>
+
+            <h1 class="text-4xl md:text-5xl font-bold tracking-[0.25em] uppercase text-white drop-shadow-[0_0_15px_rgba(255,255,255,0.25)] mb-2">
+                Data Deletion Policy
+            </h1>
+            <p class="text-red-500 tracking-[0.1em] uppercase text-sm mb-12">Crosslive - Live Streaming Platform</p>
+
+            <div class="privacy-content space-y-8 text-base leading-relaxed">
+
+                <section>
+                    <h2 class="text-2xl font-bold text-white mb-4 uppercase tracking-[0.15em]">1. Introduction</h2>
+                    <p>
+                        Crosslive respects your right to delete your personal data at any time. This page explains how to delete your data from your Crosslive account and how to revoke the app's access to your Google Account data, including YouTube data.
+                    </p>
+                </section>
+
+                <section>
+                    <h2 class="text-2xl font-bold text-white mb-4 uppercase tracking-[0.15em]">2. How to Delete Your Data on Crosslive</h2>
+                    <p class="mb-3">You can request deletion of your account and all associated data in two ways:</p>
+                    <ul class="list-disc list-inside space-y-2 ml-2">
+                        <li><strong>By Email:</strong> send a request to <strong>alisucodm@gmail.com</strong> with the subject "Account Deletion". The deletion will be processed within 30 days.</li>
+                        <li><strong>In the App:</strong> go to your account settings and select the "Delete Account" option.</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2 class="text-2xl font-bold text-white mb-4 uppercase tracking-[0.15em]">3. How to Revoke Crosslive's Access to Your Google Account</h2>
+                    <p class="mb-3">You can revoke Crosslive's permission to access your Google Account data (including YouTube) at any time:</p>
+                    <ol class="list-decimal list-inside space-y-2 ml-2">
+                        <li>Go to your Google Account permissions page: <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener" class="text-red-400 hover:text-red-300 underline underline-offset-2">myaccount.google.com/permissions</a></li>
+                        <li>Select <strong>Crosslive</strong> in the list of apps with access.</li>
+                        <li>Click <strong>"Remove access"</strong>.</li>
+                    </ol>
+                    <p class="mt-3">After revoking access, Crosslive immediately loses the ability to read or update your YouTube data. Any stored access tokens are automatically invalidated by Google.</p>
+                </section>
+
+                <section>
+                    <h2 class="text-2xl font-bold text-white mb-4 uppercase tracking-[0.15em]">4. Data That Is Deleted</h2>
+                    <p class="mb-3">When you request deletion or revoke access, the following data is removed:</p>
+                    <ul class="list-disc list-inside space-y-2 ml-2">
+                        <li>Authentication data (email, username, encrypted password)</li>
+                        <li>Profile information (photo, bio, description)</li>
+                        <li>Streaming settings and live history</li>
+                        <li>Comments, reactions, followers and block lists</li>
+                        <li>Access log records associated with your account</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2 class="text-2xl font-bold text-white mb-4 uppercase tracking-[0.15em]">5. Data Retained for Legal Obligations</h2>
+                    <p>
+                        Some data may be kept for up to 5 years after account deletion, solely to comply with legal obligations, resolve disputes, and keep audit and security records. This data is not used for any other purpose.
+                    </p>
+                </section>
+
+                <section>
+                    <h2 class="text-2xl font-bold text-white mb-4 uppercase tracking-[0.15em]">6. Contact</h2>
+                    <p class="mb-3">
+                        For questions about this Data Deletion Policy or to follow up on a deletion request, contact:
+                    </p>
+                    <div class="bg-gray-900/50 border border-gray-800 p-4 rounded mt-3">
+                        <p><strong>Email:</strong> alisucodm@gmail.com</p>
+                        <p><strong>Last updated:</strong> December 15, 2026</p>
+                    </div>
+                </section>
+
+                <div class="border-t border-gray-800 mt-12 pt-8 text-center text-sm text-gray-500">
+                    <p>© 2026 Crosslive. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

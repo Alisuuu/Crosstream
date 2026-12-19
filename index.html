@@ -114,6 +114,7 @@
             </a>
             <p class="mt-2 text-[11px] text-gray-400 font-sans">
                 Se o app não abrir automaticamente, toque no botão acima.
+                <a id="open-app-direct" href="alive://callback" class="underline text-gray-300 ml-1">Link direto</a>
             </p>
         </div>
     </div>
@@ -125,19 +126,22 @@
                 var h = window.location.hash.substring(1);
                 var p = [q, h].filter(Boolean).join("&");
                 if (p) {
+                    var isAndroid = /Android/i.test(navigator.userAgent);
                     var appUrl = "alive://callback?" + p;
                     var intentUrl = "intent://callback?" + p + "#Intent;scheme=alive;package=com.alisu.alive;end";
                     var btn = document.getElementById("open-app-btn");
+                    var direct = document.getElementById("open-app-direct");
                     var container = document.getElementById("open-app-container");
                     if (btn && container) {
-                        btn.setAttribute("href", appUrl);
+                        btn.setAttribute("href", isAndroid ? intentUrl : appUrl);
+                        if (direct) direct.setAttribute("href", appUrl);
                         container.classList.remove("hidden");
                     }
-                    window.location.href = appUrl;
-                    if (/Android/i.test(navigator.userAgent)) {
+                    window.location.href = isAndroid ? intentUrl : appUrl;
+                    if (isAndroid) {
                         setTimeout(function () {
                             if (!document.hidden) {
-                                window.location.href = intentUrl;
+                                window.location.href = appUrl;
                             }
                         }, 450);
                     }
